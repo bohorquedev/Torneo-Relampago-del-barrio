@@ -1,1 +1,2 @@
-David Payares
+- David Payares
+- Miguel Angel Mendez Arrieta
